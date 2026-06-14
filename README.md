@@ -10,6 +10,7 @@ I am passionate about cybersecurity, ethical hacking, and security research. I e
 
 - Ethical Hacking
 - Penetration Testing
+- cloud security
 - Network Security
 - Web Application Security
 - Digital Forensics
@@ -25,6 +26,8 @@ I am passionate about cybersecurity, ethical hacking, and security research. I e
 - Java
 - JavaScript
 - SQL
+- C
+- HTML
 
 ### Security Tools
 - Nmap
@@ -32,6 +35,7 @@ I am passionate about cybersecurity, ethical hacking, and security research. I e
 - Burp Suite
 - Metasploit
 - OWASP ZAP
+
 
 ### Operating Systems
 - Linux
@@ -50,14 +54,12 @@ Real-time network traffic analysis and monitoring solution.
 ### Security Automation Scripts
 Collection of scripts for automating security-related tasks.
 
+### password craker 
 ---
 
 ## 📜 Certifications
-
-- Google Cybersecurity Professional Certificate (if completed)
-- CompTIA Security+ (if completed)
 - TryHackMe Learning Paths
-
+- Critical Infrastructure Protection Certificate from OPSWAT Academy
 ---
 
 ## 🌱 Currently Learning
@@ -66,6 +68,8 @@ Collection of scripts for automating security-related tasks.
 - Cloud Security
 - SOC Operations
 - Malware Analysis
+- Cyber attacks
+- ethical hacking 
 
 ---
 
